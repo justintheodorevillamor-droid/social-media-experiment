@@ -170,8 +170,15 @@ button:hover {
 
 /* SUBMIT BUTTON CONTAINER */
 .submit-container {
-    position: static;
-    margin-top: 40px;
+    display: block;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 15px;
+    background-color: #f0f2f5;
+    z-index: 1001;
 }
 
 /* SUBMIT BUTTON */
@@ -423,21 +430,7 @@ button:hover {
         margin: 0;
         padding: 10px;
     }
-    .submit-container {
-        display: block;
-        position: fixed;
-        bottom: 0;
-        left: 0;
-        width: 100%;
-        box-sizing: border-box;
-        padding: 12px 15px;
-        background-color: #f0f2f5;
-        z-index: 1001;
-    }
-
-    #submit-button {
-        width: 100%;
-    }
+    
     body {
         padding-bottom: 85px;
     }
