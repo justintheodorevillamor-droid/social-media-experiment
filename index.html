@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Experiment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+    <div id="consent-overlay">
+        <div class="consent-modal">
+
+            <h2>Research Participation</h2>
+
+            <h3>Before You Begin</h3>
+
+            <p>
+                You are invited to participate in a research study
+                examining how commercial interface elements influence
+                video engagement in a simulated social media feed.
+            </p>
+
+            <ul>
+                <li>Participation is voluntary.</li>
+                <li>You may decline without penalty.</li>
+                <li>Your interactions with the simulated feed will be
+                recorded for research purposes.</li>
+                <li>No actual purchases or external transactions will occur.</li>
+                <li>Your responses will be handled confidentially.</li>
+            </ul>
+
+            <p>
+                By selecting "I Agree", you confirm that you have read
+                and understood the study information and agree to
+                participate, subject to the approved consent process.
+            </p>
+
+            <div class="consent-actions">
+                <button id="decline-consent" type="button">
+                    Decline
+                </button>
+
+                <button id="accept-consent" type="button">
+                    I Agree
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+
+    <header class="page-header">
+        <h1>Social Feed</h1>
+    </header>
+
+    <main class="page-layout">
+
+        <aside class="left-panel">
+
+            <h3 class="sidebar-heading">Suggested Profiles</h3>
+            
+    <div class="decoration-card large">
+        <div class="fake-line"></div>
+        <div class="fake-line short"></div>
+        <div class="fake-image"></div>
+    </div>
+
+    <div class="decoration-card medium">
+        <div class="fake-profile">
+            <div class="fake-avatar"></div>
+            <div>
+                <div class="fake-line"></div>
+                <div class="fake-line short"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="decoration-card medium">
+        <div class="fake-profile">
+            <div class="fake-avatar"></div>
+            <div>
+                <div class="fake-line"></div>
+                <div class="fake-line short"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="decoration-card small"></div>
+    <div class="decoration-card large"></div>
+
+</aside>
+
+        <section class="feed-panel">
+            <div id="feed-container"></div>
+
+        <!-- POST-EXPERIMENT QUESTIONNAIRE -->
+            <div id="questionnaire-container">
+                <form id="questionnaire-form">
+
+                    <h2>Post-Experiment Questionnaire</h2>
+
+                    <p>
+                        Please answer the following questions based on
+                        your experience using the simulated social media feed.
+                    </p>
+
+                    <fieldset class="question">
+                        <legend>
+                            <strong>1. Which of the following interface elements, if any,
+                            stood out to you or were particularly memorable while using the feed?</strong>
+                        </legend>
+
+                        <label>
+                            <input type="checkbox" name="q1" value="Sponsored label">
+                            Sponsored label
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="q1" value="Order Now button">
+                            Order Now button
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="q1" value="Website preview">
+                            Website preview
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="q1" value="None">
+                            None of these stood out to me
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="q1" value="I don't remember">
+                            I don't remember
+                        </label>
+                    </fieldset>
+
+                    <fieldset class="question">
+                        <legend>
+                            <strong>2. What did the word "Sponsored" suggest to you when you encountered it in the feed?</strong>
+                        </legend>
+
+                        <label>
+                            <input type="radio" name="q2" value="Paid or promoted content" required>
+                            The post was paid for or promoted by a sponsor.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q2" value="Ordinary recommendation">
+                            The post was an ordinary recommendation.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q2" value="Account identity">
+                            The label was part of the account's name or identity.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q2" value="Unsure">
+                            I wasn't sure.
+                        </label>
+                    </fieldset>
+
+                    <fieldset class="question">
+                        <legend>
+                            <strong>3. What did the "Order Now" button suggest to you when you encountered it in the feed?</strong>
+                        </legend>
+
+                        <label>
+                            <input type="radio" name="q3" value="Purchase or order" required>
+                            It encouraged me to purchase or order something.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q3" value="Learn more">
+                            It encouraged me to learn more about something.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q3" value="Decorative element">
+                            It was simply a decorative interface element.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q3" value="Unsure">
+                            I wasn't sure.
+                        </label>
+                    </fieldset>
+
+                    <fieldset class="question">
+                        <legend>
+                            <strong>4. The interface elements influenced my decisions about which videos to watch.</strong>
+                        </legend>
+
+                        <label>
+                            <input type="radio" name="q4" value="1 - Strongly disagree" required>
+                            1 — Strongly disagree
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q4" value="2 - Disagree">
+                            2 — Disagree
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q4" value="3 - Neither agree nor disagree">
+                            3 — Neither agree nor disagree
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q4" value="4 - Agree">
+                            4 — Agree
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q4" value="5 - Strongly agree">
+                            5 — Strongly agree
+                        </label>
+                    </fieldset>
+
+                    <fieldset class="question">
+                        <legend>
+                            <strong>5. Which of the following, if any, influenced your decisions while using the feed?</strong>
+                        </legend>
+
+                        <label>
+                            <input type="checkbox" name="q5" value="Sponsored label">
+                            Sponsored label
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="q5" value="Order Now button">
+                        Order Now button
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="q5" value="Website preview">
+                        Website preview
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="q5" value="Video content">
+                        Video content itself
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="q5" value="Other">
+                        Other
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="q5" value="None">
+                        None of these
+                    </label>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>
+                        <strong>6. Was there anything else that influenced your decisions while using the simulated feed? Please explain.</strong>
+                        <span>(Optional)</span>
+                    </legend>
+
+                    <textarea
+                        name="q6"
+                        id="q6"
+                        rows="4"
+                        placeholder="Write your response here..."
+                    ></textarea>
+                </fieldset>
+
+                <p id="questionnaire-status" aria-live="polite"></p>
+                
+                <button type="submit" id="questionnaire-submit">
+                    Submit Questionnaire
+                </button>
+
+                </form>
+            </div>
+        </section>
+
+        <aside class="right-panel">
+
+            <div class="right-topbar">
+
+                <div class="respondent-avatar">
+                    <div class="fake-avatar"></div>
+                </div>
+
+                <div class="sidebar-search">
+                    <span class="search-icon">⌕</span>
+                    <span class="search-placeholder">Search</span>
+                </div>
+
+            </div>
+
+            <div class="right-decoration">
+
+                <h3 class="sidebar-heading">Explore More</h3>
+
+                <div class="decoration-card medium">
+                    <div class="fake-line"></div>
+                    <div class="fake-line short"></div>
+                    <div class="fake-image"></div>
+                </div>
+                <div class="decoration-card large"></div>
+                <div class="decoration-card small"></div>
+                <div class="decoration-card medium">
+                    <div class="fake-line"></div>
+                    <div class="fake-line short"></div>
+                </div>
+
+            </div>
+
+            <div class="submit-container">
+                <p id="submission-status" aria-live="polite"></p>
+                <button id="submit-button" type="button">
+                    Submit Experiment
+                </button>
+            </div>
+
+        </aside>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
